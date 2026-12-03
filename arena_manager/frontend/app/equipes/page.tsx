@@ -1,0 +1,4 @@
+import Nav from "@/components/Nav";
+import {api,Equipe} from "@/lib/api";
+export default async function Equipes(){let equipes:Equipe[]=[];try{equipes=await api<Equipe[]>("/equipes")}catch{}
+return <main className="max-w-7xl mx-auto p-5 md:p-8 grid md:grid-cols-[230px_1fr] gap-6"><Nav/><section><p className="text-emerald-400 text-sm tracking-widest">PARTICIPANTES</p><h1 className="text-3xl font-bold mt-2 mb-6">Equipes</h1><div className="grid md:grid-cols-2 gap-4">{equipes.map(e=><div className="panel p-5" key={e.id}><h2 className="font-bold text-xl">{e.nome}</h2><p className="muted text-sm mt-1">{e.sigla} · {e.cidade}</p><p className="text-emerald-300 text-sm mt-4">{e.total_atletas} atletas</p></div>)}</div>{!equipes.length&&<p className="muted">Nenhuma equipe retornada pela API.</p>}</section></main>}

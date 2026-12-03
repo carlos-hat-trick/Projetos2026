@@ -1,0 +1,9 @@
+@import "tailwindcss";
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#07110d;color:#edf5ef;font-family:Arial,Helvetica,sans-serif}
+button,input,select,textarea{font:inherit}
+.panel{background:#101e17;border:1px solid #23392b;border-radius:16px}
+.muted{color:#9db2a2}
+
+.field{background:#07110d;border:1px solid #294433;border-radius:9px;padding:11px;color:#edf5ef}.action{background:#10b981;color:#04130b;border-radius:9px;padding:11px 15px;font-weight:700}.action:hover{background:#34d399}
