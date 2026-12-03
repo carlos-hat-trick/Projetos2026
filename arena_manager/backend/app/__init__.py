@@ -13,7 +13,14 @@ def create_app():
     db.init_app(app)
     migrate.init_app(app, db)
     jwt.init_app(app)
-    CORS(app, resources={r"/api/*": {"origins": os.getenv("FRONTEND_ORIGIN", "http://localhost:3000")}})
+    origins = [
+        "http://localhost:3000",
+        "https://frontend-woad-delta-20.vercel.app",
+    ]
+    configured_origin = os.getenv("FRONTEND_ORIGIN")
+    if configured_origin:
+        origins.append(configured_origin)
+    CORS(app, resources={r"/api/*": {"origins": origins}})
     from app.models import entities
     from app.routes.api import api
     app.register_blueprint(api)
