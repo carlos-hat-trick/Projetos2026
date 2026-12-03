@@ -156,8 +156,9 @@ Preencha os nomes e a contribuição real de cada integrante antes de entregar.
 
 ## URLs de entrega
 
-- GitHub: preencher após criar o repositório público.
-- Aplicação hospedada: preencher após publicar e testar.
+- Repositório GitHub: https://github.com/carlos-hat-trick/Projetos2026/tree/main/arena_manager
+- Aplicação hospedada: https://frontend-woad-delta-20.vercel.app
+- API hospedada: https://backend-five-psi-11.vercel.app/api
 
 
 ## Área administrativa
